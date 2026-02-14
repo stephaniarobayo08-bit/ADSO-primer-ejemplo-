@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/servicios.css">
+
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <!-- Bootstrap JS, Popper.js y jQuery -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+     <title>Mi Empresa.</title>
+</head>
+
+<!-- Encabezado del sitio -->
+    <header>
+        <div class="header-contenedor">
+            <!-- Logo y Nombre de la Empresa -->
+            <div class="logo-nombre">
+                <a href="index.html">
+                    <img src="img/logo.jpeg" alt="Logo empresa" class="logo">
+                </a>
+            </div>
+            
+            <!-- Barra de navegación -->
+            <nav class="navbarra">
+                <ul>
+                    <!-- Enlaces a las  páginas -->
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="http://localhost/enjoy/mvc-administrador/public/index.php?action=login" target="_blank">Admin</a></li>
+                    <li><a href="http://localhost/enjoy/mvc-usuario/vista/inicioVista.php" target="_blank">Cliente</a></li>
+                    <li><a href="http://localhost/enjoy/mvc-venta/vista/venta.php" target="_blank">Venta</a></li>
+                    <li><a href="http://localhost/enjoy/contacto.html" target="_blank" class="contacto">Contacto</a></li> 
+               </ul>
+            </nav>
+
+          
+    </header>
+
+<body>
+  <header class="service-header">
+    <div class="container">
+      <h1 class="animate_animated animate_fadeInDown">Nuestra Experiencia de Servicio</h1>
+      <p class="subtitle animate_animated animate_fadeInUp">Descubre todo lo que podemos ofrecerte</p>
+    </div>
+    <div class="header-overlay"></div>
+  </header>
+
+  <main class="service-main">
+    <section id="servicios-principales" class="service-section">
+      <div class="container">
+        <h2 class="section-title">Servicios principales</h2>
+        <div class="service-grid">
+
+          <!-- Servicio 1 -->
+          <div class="service-card animate_animated animate_fadeIn">
+            <div class="service-icon">
+              <i class="fas fa-computer"></i>
+            </div>
+            <h3>Atención virtual personalizada</h3>
+            <p>Asesoría y atención personalizada en línea para ayudarte a elegir tus postres ideales</p>
+            <div class="service-details">
+              <ul>
+                <li>Recomendación según el evento (cumpleaños, regalos, celebraciones)</li>
+                <li>Catálogo digital con opciones personalizables</li>
+                <li>Soporte de redes sociales</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Servicio 2 -->
+          <div class="service-card animate_animated animate_fadeIn">
+            <div class="service-icon">
+              <i class="fas fa-motorcycle"></i>
+            </div>
+            <h3>Postres a domicilio</h3>
+            <p>Empaque especial para mantener temperatura y presentación de tus postres donde quiera que vayas</p>
+            <div class="service-details">
+              <ul>
+                <li>Envases ecológicos y reutilizables</li>
+                <li>Instrucciones de conservación del producto</li>
+                <li>Etiquetas con fecha de consumo preferente</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Servicio 3 -->
+          <div class="service-card animate_animated animate_fadeIn">
+            <div class="service-icon">
+              <i class="fas fa-birthday-cake"></i>
+
+            </div>
+            <h3>Postres personalizados</h3>
+            <p>Creación de gelatinas y postres únicos adaptados a tus gustos.</p>
+            <div class="service-details">
+              <ul>
+                <li>Diseños temáticos y colores a elección</li>
+                <li>Frases, nombres o mensajes especiales</li>
+                <li>Opciones para cumpleaños, aniversarios, bodas y más</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Servicio 4 -->
+          <div class="service-card animate_animated animate_fadeIn">
+            <div class="service-icon">
+              <i class="fas fa-calendar-check"></i>
+            </div>
+            <h3>Ediciones especiales</h3>
+            <p>Disfruta colecciones únicas de postres inspiradas en temporadas, tendencias y fechas especiales</p>
+            <div class="service-details">
+              <ul>
+                <li>Diseños exclusivos por temporada</li>
+                <li>Sabores nuevos cada vez</li>
+                <li>Disponibilidad limitada, ¡no te la pierdas!</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section id="servicios-especiales" class="service-section bg-light">
+  <div class="container">
+    <h2 class="section-title">Servicios especiales</h2>
+
+    <div class="featured-service" style="flex-direction: column; align-items: center; text-align: center;">
+      <div class="featured-content" style="max-width: 700px;">
+        <h3 style="color: rgb(236, 66, 171);">Facilidad de pedido</h3>
+        <p>Pide directamente desde un dispositivo móvil desde la comodidad de tu cama</p>
+        <ul class="featured-list" style="text-align: left; display: inline-block;">
+          <li><i class="fas fa-check-circle"></i> Eficacia y rapidez a la hora de entregar los pedidos</li>
+          <li><i class="fas fa-check-circle"></i> Sistema de enfriamiento para tus postres</li>
+          <li><i class="fas fa-check-circle"></i> Reembolso</li>
+          <li><i class="fas fa-check-circle"></i> Atención inmediata por redes sociales</li>
+        </ul>
+
+        <p style="margin-top: 20px; font-weight: bold; font-size: 1.2rem;">
+          ¡Haz tu pedido hoy y déjate endulzar por nuestras creaciones únicas!
+        </p>
+      </div>
+    </div>
+
+    
+  <!-- Footer -->
+  <footer class="service-footer">
+  <div class="container">
+    <div class="footer-content">
+      
+      <div class="footer-about">
+        <h4>Sobre nosotros</h4>
+        <p>Endulzando corazones desde 2025 con amor y sabor casero.</p>
+      </div>
+
+      <div class="foot-links">
+        <h4>Servicios</h4>
+          <div class="footer-order-box">
+            <p>¿Quieres hacer un encargo o pedido especial?</p>
+            <a href="https://wa.me/573235200816?text=Hola%2C%20quiero%20hacer%20un%20pedido%20de%20postres%20o%20gelatinas" target="_blank" class="order-button">
+              <i class="fab fa-whatsapp"></i> Haz tu pedido por WhatsApp
+            </a>
+          </div>
+      </div>
+
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2023 Enjoy gelatinas y postres. Todos los derechos reservados.</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/share/15QM7ZEL91/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/enjoy_gelatinas_y_postres?igsh=MTNqOG5rMHhnMmw5&utm_source=qr"><i class="fab fa-instagram"></i></a>
+        <a href="https://x.com/enjoy_postres?s=11"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <!-- Scripts -->
+  <script src="js/scripts.js"></script>
+  <script src="js/servicios.js"></script>
+  <script src="js/productos.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"></script>
+  <script src="js/contacto.js"></script>
+
+</body>
+</html>
